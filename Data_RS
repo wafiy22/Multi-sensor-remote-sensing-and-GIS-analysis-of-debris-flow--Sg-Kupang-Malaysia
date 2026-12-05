@@ -1,1 +1,20 @@
 
+UTF-8
+GEOGCS["GCS_WGS_1984",DATUM["D_WGS_1984",SPHEROID["WGS_1984",6378137.0,298.257223563]],PRIMEM["Greenwich",0.0],UNIT["Degree",0.0174532925199433]],VERTCS["EGM96_Geoid",VDATUM["EGM96_Geoid"],PARAMETER["Vertical_Shift",0.0],PARAMETER["Direction",1.0],UNIT["Meter",1.0]]
+UTF-8
+PROJCS["WGS_1984_UTM_Zone_47N",GEOGCS["GCS_WGS_1984",DATUM["D_WGS_1984",SPHEROID["WGS_1984",6378137.0,298.257223563]],PRIMEM["Greenwich",0.0],UNIT["Degree",0.0174532925199433]],PROJECTION["Transverse_Mercator"],PARAMETER["False_Easting",500000.0],PARAMETER["False_Northing",0.0],PARAMETER["Central_Meridian",99.0],PARAMETER["Scale_Factor",0.9996],PARAMETER["Latitude_Of_Origin",0.0],UNIT["Meter",1.0]]
+
+
+UTF-8
+PROJCS["WGS_1984_UTM_Zone_47N",GEOGCS["GCS_WGS_1984",DATUM["D_WGS_1984",SPHEROID["WGS_1984",6378137.0,298.257223563]],PRIMEM["Greenwich",0.0],UNIT["Degree",0.0174532925199433]],PROJECTION["Transverse_Mercator"],PARAMETER["False_Easting",500000.0],PARAMETER["False_Northing",0.0],PARAMETER["Central_Meridian",99.0],PARAMETER["Scale_Factor",0.9996],PARAMETER["Latitude_Of_Origin",0.0],UNIT["Meter",1.0]]
+
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="en"><Esri><CreaDate>20260917</CreaDate><CreaTime>23344400</CreaTime><ArcGISFormat>1.0</ArcGISFormat><SyncOnce>TRUE</SyncOnce><DataProperties><itemProps><itemLocation><linkage Sync="TRUE">file://\\WAFIY_PC\C$\Users\mwadl\Documents\ArcGIS\Default.gdb</linkage><protocol Sync="TRUE">Local Area Network</protocol></itemLocation></itemProps><copyHistory><copy source="D:\Sungai_Kupang_Morphology2\Sungai_Kupang_River" dest="\\WAFIY_PC\D$\Sungai_Kupang_Morphology2\Sungai_Kupang_Morphology\Sungai_Kupang_River" date="20260917" time="23155000"></copy></copyHistory><lineage><Process ToolSource="c:\program files (x86)\arcgis\desktop10.8\ArcToolbox\Toolboxes\Data Management Tools.tbx\CalculateField" Date="20260917" Time="232415">CalculateField Sungai_Kupang_River River_id 1 VB #</Process><Process ToolSource="c:\program files (x86)\arcgis\desktop10.8\ArcToolbox\Toolboxes\Data Management Tools.tbx\CalculateField" Date="20260917" Time="232546">CalculateField Sungai_Kupang_River river_name "Sungai Kupang" VB #</Process><Process ToolSource="c:\program files (x86)\arcgis\desktop10.8\ArcToolbox\Toolboxes\Data Management Tools.tbx\Project" Date="20260917" Time="233201">Project Sungai_Kupang_River C:\Users\mwadl\Documents\ArcGIS\Default.gdb\Sungai_Kupang_River_Project1 PROJCS['WGS_1984_UTM_Zone_47N',GEOGCS['GCS_WGS_1984',DATUM['D_WGS_1984',SPHEROID['WGS_1984',6378137.0,298.257223563]],PRIMEM['Greenwich',0.0],UNIT['Degree',0.0174532925199433]],PROJECTION['Transverse_Mercator'],PARAMETER['False_Easting',500000.0],PARAMETER['False_Northing',0.0],PARAMETER['Central_Meridian',99.0],PARAMETER['Scale_Factor',0.9996],PARAMETER['Latitude_Of_Origin',0.0],UNIT['Meter',1.0]] # GEOGCS['GCS_WGS_1984',DATUM['D_WGS_1984',SPHEROID['WGS_1984',6378137.0,298.257223563]],PRIMEM['Greenwich',0.0],UNIT['Degree',0.0174532925199433]],VERTCS['EGM96_Geoid',VDATUM['EGM96_Geoid'],PARAMETER['Vertical_Shift',0.0],PARAMETER['Direction',1.0],UNIT['Meter',1.0]] NO_PRESERVE_SHAPE # NO_VERTICAL</Process></lineage></DataProperties></Esri></metadata>
+
+system:index,active_post,active_pre,former_active,new_active,site,stable,valid_both,valid_post,valid_pre,.geo
+0,22.71372549019608,29.325490196078434,24.337254901960783,19.725490196078432,Kampung Iboi,2.988235294117647,647.4000000000001,647.4000000000001,703.2274509803923,"{""type"":""Point"",""coordinates"":[100.86624400000001,5.565606999999999]}"
+1,11.23529411764706,30.584313725490198,20.607843137254903,1.2588235294117647,Kampung Pisang,9.976470588235294,703.2627450980392,703.2627450980392,703.2627450980392,"{""type"":""Point"",""coordinates"":[100.866406,5.562861]}"
+2,270.9019607843136,237.4745098039216,27.007843137254902,60.43529411764706,Hilir Sungai Kupang,210.4666666666667,703.1960784313728,703.1960784313728,703.1960784313728,"{""type"":""Point"",""coordinates"":[100.843019,5.63789]}"
+
+UTF-8
+UTF-8
